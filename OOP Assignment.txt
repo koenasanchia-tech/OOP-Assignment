@@ -1,0 +1,49 @@
+Assignment 1
+
+# Simple Smartphone class
+class Smartphone:
+    def __init__(self, brand, model):
+        self.brand = brand
+        self.model = model
+    
+    def make_call(self, number):
+        print(f"{self.brand} {self.model} is calling {number}...")
+
+# Inheritance example
+class GamingPhone(Smartphone):
+    def play_game(self, game):
+        print(f"{self.brand} {self.model} is playing {game}!")
+
+# Create objects
+phone1 = Smartphone("Samsung", "Galaxy S23")
+phone2 = GamingPhone("ASUS", "ROG Phone 7")
+
+# Test methods
+phone1.make_call("0821234567")
+phone2.make_call("0827654321")
+phone2.play_game("PUBG Mobile")
+
+Activity 1
+
+# Base class
+class Vehicle:
+    def move(self):
+        pass  # will be different for each vehicle
+
+class Car(Vehicle):
+    def move(self):
+        print("Driving 🚗")
+
+class Plane(Vehicle):
+    def move(self):
+        print("Flying ✈️")
+
+class Boat(Vehicle):
+    def move(self):
+        print("Sailing ⛵")
+
+# Test all
+vehicles = [Car(), Plane(), Boat()]
+
+for v in vehicles:
+    v.move()
